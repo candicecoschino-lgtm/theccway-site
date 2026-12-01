@@ -1,29 +1,41 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Jump | The CC Way</title>
-    <link rel="stylesheet" href="/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Jump | The CC Way</title>
+  <meta name="description" content="A personal story about courage, fear, and learning to take the leap before you feel ready.">
+  <meta name="theme-color" content="#001F3F">
+  <link rel="canonical" href="https://theccway.com/blog/the-jump/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Jump | The CC Way">
+  <meta property="og:description" content="A personal story about courage, fear, and learning to take the leap before you feel ready.">
+  <meta property="og:url" content="https://theccway.com/blog/the-jump/">
+  <link rel="icon" href="/assets/cc-mark.png" type="image/png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/script.js" defer></script>
 </head>
 <body>
-
-<header>
-    <div class="header-container">
-        <div class="logo">
-            <img src="/logo.png" alt="The CC Way">
-        </div>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/blog/">Blog</a>
-            <a href="/about/">About</a>
-            <a href="/#email-signup" class="nav-cta">Subscribe</a>
-        </nav>
-    </div>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="The CC Way home">
+      <img src="/assets/cc-mark.png" width="46" height="46" alt="">
+      <span>The CC Way</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/portfolio/">Portfolio</a>
+      <a href="/innovation-lab/">Innovation Lab</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <a href="/connect/">Connect With Me</a>
+    </nav>
+  </div>
 </header>
-
-<main class="article-page">
+<main class="article-page" id="main-content" tabindex="-1">
+  <p class="article-back"><a class="text-link" href="/blog/">Back to the Blog</a></p>
 
     <section class="article-hero">
         <p class="article-kicker">Personal Essay</p>
@@ -214,41 +226,15 @@
     </article>
 
 </main>
-
-<section id="email-signup" class="email-signup container">
-    <h3>Stay Updated</h3>
-    <p>Get new articles delivered to your inbox.</p>
-    <form class="email-signup-form" id="signup-form">
-        <input type="email" placeholder="Your email" required>
-        <button type="submit">Subscribe</button>
-    </form>
-</section>
-
-<footer>
-    <div class="container" style="max-width: 1000px; margin: 0 auto; padding: 0 2rem;">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>The CC Way</h4>
-                <p style="font-size: 0.9rem; margin-bottom: 1rem;">Lead Well. Grow Boldly. Reinvent Often.</p>
-            </div>
-            <div class="footer-section">
-                <h4>Pages</h4>
-                <a href="/">Home</a>
-                <a href="/blog/">Blog</a>
-                <a href="/about/">About</a>
-            </div>
-            <div class="footer-section">
-                <h4>Connect</h4>
-                <a href="mailto:hello@theccway.com">Email</a>
-                <a href="/#email-signup">Subscribe</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 The CC Way. All rights reserved. Onward.</p>
-        </div>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="footer-brand" href="/">The CC Way</a>
+      <p>Lead Well. Grow Boldly. Reinvent Often.</p>
     </div>
+    <a href="/connect/">Connect With Me</a>
+    <p class="signoff">ONWARD.</p>
+  </div>
 </footer>
-
-<script src="/js/script.js"></script>
 </body>
 </html>
