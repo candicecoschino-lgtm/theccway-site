@@ -192,6 +192,51 @@ h3 { font-size: clamp(1.45rem, 2.6vw, 2rem); letter-spacing: -.02em; }
   border-left: .2rem solid var(--electric);
   background: var(--white);
 }
+.hero-tagline {
+  color: var(--light-blue);
+  font-weight: 700;
+  margin-top: 1.1rem;
+}
+
+.executive-impact { background: var(--navy); color: var(--white); }
+.executive-impact h2 { color: var(--white); }
+.impact-grid {
+  display: grid;
+  gap: 1.25rem;
+  padding: 0;
+  margin: 1.75rem 0 0;
+  list-style: none;
+}
+.impact-grid li { border-top: 1px solid #6388ab; padding-top: 1rem; }
+.impact-grid strong {
+  display: block;
+  color: var(--light-blue);
+  font: 400 clamp(1.65rem, 2.8vw, 2.6rem)/1.08 var(--serif);
+}
+.impact-grid p { margin-top: .6rem; color: #deebf8; }
+.experience-grid { margin-top: 1.75rem; }
+
+@media (min-width: 41rem) {
+  .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 57rem) {
+  .impact-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+.career-timeline {
+  max-width: 48rem;
+  margin: 2rem 0 0;
+  padding-inline-start: 2rem;
+  border-inline-start: 2px solid var(--electric);
+}
+
+.career-timeline li + li { margin-top: 1.75rem; }
+.career-timeline li::marker { color: var(--blue-text); font-weight: 700; }
+.career-timeline .eyebrow { margin-bottom: .45rem; }
+.career-timeline h3 + p,
+.career-timeline p + p { margin-top: .45rem; color: var(--muted); }
+
 .essay-list { max-width: 57rem; }
 .essay { padding-block: 1.6rem; border-bottom: 1px solid var(--line); }
 .essay:first-child { padding-top: 0; }
@@ -237,8 +282,8 @@ h3 { font-size: clamp(1.45rem, 2.6vw, 2rem); letter-spacing: -.02em; }
   }
 
   .hero-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
-  .home-hero h1 { font-size: clamp(3.3rem, 6.15vw, 6rem); }
+  .home-hero h1 { font-size: clamp(2.9rem, 4.55vw, 4.85rem); }
   .split { grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr); gap: 2rem 4rem; }
   .about-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; gap: 3rem; }
-  .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Innovation Lab | The CC Way</title>
-  <meta name="description" content="Explore the project showcase for FortuneHire.com, Role Rehearsal, Health Accident Life, and future technology work.">
+  <meta name="description" content="Explore the project showcase for FortuneHire, Role Rehearsal and applied AI product development.">
   <meta name="theme-color" content="#001F3F">
   <link rel="canonical" href="https://theccway.com/innovation-lab/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Innovation Lab | The CC Way">
-  <meta property="og:description" content="Explore the project showcase for FortuneHire.com, Role Rehearsal, Health Accident Life, and future technology work.">
+  <meta property="og:description" content="Explore the project showcase for FortuneHire, Role Rehearsal and applied AI product development.">
   <meta property="og:url" content="https://theccway.com/innovation-lab/">
   <link rel="icon" href="/assets/cc-mark.png" type="image/png">
   <link rel="stylesheet" href="/css/style.css">
@@ -39,55 +39,42 @@
     <div class="wrap">
       <p class="eyebrow">Technology projects</p>
       <h1>Innovation Lab</h1>
-      <p class="lede">A place for my technology projects and experiments. Project details and demos are pending approval.</p>
+      <p class="lede">I use the Innovation Lab to explore product ideas, define the problem each one should solve, and test where technology can make work or decisions easier.</p>
     </div>
   </section>
-  <section class="wrap section">
-    <h2>Projects</h2>
-    <ul class="project-grid">
+  <section class="wrap section" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <ul class="project-grid" role="list">
       <li>
         <article class="project">
-          <h3>FortuneHire.com</h3>
-          <p>Case study pending approval</p>
+          <h3>FortuneHire</h3>
+          <p>FortuneHire is an independent job-search proof of concept that helps people compare postings from reviewed employer career sources and apply directly with the employer. The product lets users filter postings, save jobs and searches, and track applications in their browser.</p>
         </article>
       </li>
       <li>
         <article class="project">
           <h3>Role Rehearsal</h3>
-          <p>Case study pending approval</p>
-        </article>
-      </li>
-      <li>
-        <article class="project">
-          <h3>Health Accident Life</h3>
-          <p>Case study pending approval</p>
+          <p>AI-powered interview preparation application that transforms job descriptions into interactive workplace scenarios and interview practice.</p>
         </article>
       </li>
     </ul>
-    <!-- For an approved case study, use the project template below. Publish
-         screenshots and demo or repository links only when approved. -->
-    <template id="project-case-study">
-      <section class="project-details">
-        <h4>Project overview</h4>
-        <p></p>
-        <h4>Problem</h4>
-        <p></p>
-        <h4>Solution</h4>
-        <p></p>
-        <h4>Technologies used</h4>
-        <ul></ul>
-        <h4>Skills demonstrated</h4>
-        <ul></ul>
-        <h4>Screenshots</h4>
-        <div class="project-screenshots"></div>
-        <h4>Project status</h4>
-        <p></p>
-        <h4>Live demo and source code</h4>
-        <ul></ul>
-      </section>
-    </template>
-    <!-- Future AI and technology projects can be added to the project list.
-         Reserved for the future AI career ambassador. -->
+  </section>
+  <section class="tinted" aria-labelledby="case-study-title">
+    <div class="wrap section split">
+      <h2 id="case-study-title">From Trial and Error to AI-Assisted Product Development</h2>
+      <div class="prose">
+        <h3>The starting point</h3>
+        <p>Over roughly three months, I went from manually copying code into GitHub and troubleshooting by trial and error to directing AI coding agents through a structured product development process. Writing down the expected behavior before making changes gave me something concrete to test.</p>
+        <h3>Requirements and release decisions</h3>
+        <p>I began defining the problem, expected behavior, and acceptance checks before asking an agent to implement changes. I started using development branches and pull requests to review proposed changes, and deployment previews to check the experience before a release decision. On The CC Way, I specified a feature branch, a draft review process, and approval before merging or publishing to production.</p>
+        <h3>Architecture and quality</h3>
+        <p>I began evaluating architectural decisions against product needs and data sensitivity. FortuneHire is one example of a lightweight approach. Its documented design serves a static site and stores job-search activity in the browser. For The CC Way, I required mobile navigation, working links, and preservation of existing articles. The implementation was checked in desktop and mobile Chrome and on a deployment preview.</p>
+        <h3>My role and the agents’ role</h3>
+        <p>My contribution was defining the product direction and requirements, setting boundaries and quality standards, reviewing proposed changes, and deciding what needed further work or approval. AI agents generated or revised code and assisted with implementation, troubleshooting, and testing.</p>
+        <h3>Security, privacy, and responsible AI</h3>
+        <p>I consider what data a product needs, whether a change makes work easier and more accurate, and where human review matters.</p>
+      </div>
+    </div>
   </section>
 </main>
 <footer class="site-footer">
