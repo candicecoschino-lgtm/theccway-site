@@ -1,0 +1,33 @@
+.portfolio-page .page-hero { padding-block: clamp(1.98rem, 5.04vw, 4.14rem); }
+.portfolio-page .section { padding-block: clamp(1.8rem, 4.32vw, 3.78rem); }
+.portfolio-page .impact-grid strong {
+  font-size: clamp(1.45rem, 2.25vw, 2.15rem);
+  text-wrap: balance;
+}
+.portfolio-page .experience-grid { grid-template-columns: minmax(0, 1fr); }
+.portfolio-page .experience-wide p { max-width: 72ch; }
+.competency-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.competency-tags li {
+  max-width: 100%;
+  padding: .25rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  color: var(--navy);
+  background: var(--pale);
+  font-size: .9rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 57rem) {
+  .portfolio-page .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .portfolio-page .experience-wide { grid-column: 1 / -1; }
+}
