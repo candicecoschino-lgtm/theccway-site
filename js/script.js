@@ -1,33 +1,22 @@
-// Mobile Menu Toggle
-const menuToggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('nav');
+const button = document.querySelector('.menu-toggle');
 
-if (menuToggle) {
-  menuToggle.addEventListener('click', () => {
-    nav.style.display = nav.style.display === 'none' ? 'flex' : 'none';
-  });
+// Keep navigation visible when JavaScript is unavailable.
+button.hidden = false;
+
+function closeMenu() {
+  button.setAttribute('aria-expanded', 'false');
 }
 
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      target.scrollIntoView({
-        behavior: 'smooth'
-      });
-    }
-  });
+button.addEventListener('click', () => {
+  const isOpen = button.getAttribute('aria-expanded') === 'true';
+  button.setAttribute('aria-expanded', String(!isOpen));
 });
 
-// Email signup form handler
-const signupForm = document.getElementById('signup-form');
-if (signupForm) {
-  signupForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-    const email = this.querySelector('input[type="email"]').value;
-    alert('Thanks for subscribing! We\'ll be in touch soon.');
-    this.reset();
-  });
-}
+document.querySelector('.site-header').addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+    closeMenu();
+    button.focus();
+  }
+});
+
+matchMedia('(min-width: 57rem)').addEventListener('change', closeMenu);
